@@ -1,0 +1,27 @@
+{
+    "name": "ifcon/pos",
+    "description": "Pos Pcakage",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Ifcon\\Pos\\": "src/"
+        },
+        "files": [
+            "src/functions.php"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ifcon\\Pos\\PosServiceProvider"
+            ]
+        }
+    },
+    "authors": [
+        {
+            "name": "Asep",
+            "email": "hexters@gmail.com"
+        }
+    ],
+    "require": {}
+}
